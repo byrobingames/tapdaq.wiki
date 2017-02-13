@@ -104,3 +104,24 @@ From the dropdown you can select:
 - is clicked
 
 Returns true when selected event happens.
+***
+## Video Ads
+***
+**Load/Show Video ad**<br/>
+![loadshowvideo](http://www.byrobingames.com/stencyl/tapdaq/loadshowvideo.png)<br/>
+From the dropdown you can select:
+- Load
+- Show
+
+Load Video first before you can show it.
+***
+**Video Callbacks**<br/>
+![videocallback](http://www.byrobingames.com/stencyl/tapdaq/videocallbacks.png)<br/>
+From the dropdown you can select:
+- will display
+- did display
+- is closed
+- is clicked
+
+Returns true when selected event happens.
+***
