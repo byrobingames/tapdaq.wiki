@@ -9,7 +9,7 @@ You cannot use this extension with other Supported Advertising Networks extensio
 * Cross Promotion
     - Interstitial Ad
 * Mediation
-    - Banner Ad
+    - <a href="https://github.com/byrobingames/tapdaq/wiki/Implement-Tapdaq-Advertising-in-your-Stencyl-game.#banner-ads">Banner Ad</a>
     - Interstitial Ad
     - Video Ad
     - Rewarded Video Ad
