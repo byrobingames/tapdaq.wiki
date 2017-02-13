@@ -148,7 +148,7 @@ Returns true when selected event happens.
 ***
 ## Are ads ready
 ***
-**is ad ready**<br/>
+**Is ad ready**<br/>
 ![isready](http://www.byrobingames.com/stencyl/tapdaq/isready.png)<br/>
 From the dropdown you can select:
 - intertitial
@@ -156,4 +156,12 @@ From the dropdown you can select:
 - rewarded video
 
 Returns true when selected ad type is ready, it remains true as long the ad type is ready.
+***
+## Mediation Debugger
+***
+**Open mediation Debugger**<br/>
+![opendebugger](http://www.byrobingames.com/stencyl/tapdaq/opendebugger.png)<br/>
+
+This will open the Mediation Debugger, only supported on Android.<br/>
+(_will be support for iOS in the future_)
 ***
