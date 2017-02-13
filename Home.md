@@ -27,9 +27,47 @@ This extension supports the following Networks.<br/>
 * UnityAds
 * Vungle
 
-### Blocks
+## Blocks
 
-![starttapdaq](http://www.byrobingames.com/stencyl/tapdaq/starttapdaq.png)
+## Start Tapdaq
+***
+**Start Tapdaq Session**<br/>
+![starttapdaq](http://www.byrobingames.com/stencyl/tapdaq/starttapdaq.png)<br/>
+From the dropdown you can select:
+- Release mode
+- Test mode<br/>
 
-1) Put the Start Tapdaq session block in when created event of your first scene (for example in your loading scene). <br/>
+Put the Start Tapdaq session block in the when created event of your first scene (for example in your loading scene). <br/>
 **You only have to use this block once.!!**<br/>
+
+Admob and Facebook requires TestDeviceId for testing ads in you game, *Test Mode* will do this for you.<br/>
+For the other networks you need to  enable test mode in there dashboards.
+
+**Don't forget to set the block on Release mode when your publish your game, or else it will show test ads to your players.**
+***
+## Banner
+***
+**Load Banner**<br/>
+![loadbanner](http://www.byrobingames.com/stencyl/tapdaq/loadbanner.png)<br/>
+From the dropdown you can select:
+- Standaard
+- Large
+- Medium
+- Full
+- Leaderboard
+- SmartPotrait
+- SmartLandscape
+
+Use this block before you can show an banner
+***
+**Show/Hide Banner**<br/>
+![showhidebanner](http://www.byrobingames.com/stencyl/tapdaq/showhidebanner.png)<br/>
+From the dropdown you can select:
+- Show
+- Hide
+
+Can only be used when banner is loaded.
+***
+**Banner Callbacks**<br/>
+![bannercallbacks](http://www.byrobingames.com/stencyl/tapdaq/bannercallbacks.png)<br/>
+***
