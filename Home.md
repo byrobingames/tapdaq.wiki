@@ -125,3 +125,24 @@ From the dropdown you can select:
 
 Returns true when selected event happens.
 ***
+## Rewarded Video Ads
+***
+**Load/Show Rewarded Video ad**<br/>
+![loadshowrewarded](http://www.byrobingames.com/stencyl/tapdaq/loadshowrewarded.png)<br/>
+From the dropdown you can select:
+- Load
+- Show
+
+Load Rewarded Video first before you can show it.
+***
+**Rewarded Video Callbacks**<br/>
+![rewardedcallback](http://www.byrobingames.com/stencyl/tapdaq/rewardedcallbacks.png)<br/>
+From the dropdown you can select:
+- will display
+- did display
+- is closed
+- is clicked
+- succeeded
+
+Returns true when selected event happens.
+***
