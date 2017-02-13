@@ -77,7 +77,7 @@ From the dropdown you can select:
 Move banner tot Bottom or Top on runtime.
 ***
 **Banner Callbacks**<br/>
-![bannercallbacks](http://www.byrobingames.com/stencyl/tapdaq/bannercallbacks.png)<br/>
+![bannercallback](http://www.byrobingames.com/stencyl/tapdaq/bannercallbacks.png)<br/>
 From the dropdown you can select:
 - did load
 - failed to load
@@ -96,7 +96,7 @@ From the dropdown you can select:
 Load Interstitial first before you can show it.
 ***
 **Interstitial Callbacks**<br/>
-![interstitialcallbacks](http://www.byrobingames.com/stencyl/tapdaq/interstitialcallbacks.png)<br/>
+![interstitialcallback](http://www.byrobingames.com/stencyl/tapdaq/interstitialcallbacks.png)<br/>
 From the dropdown you can select:
 - will display
 - did display
