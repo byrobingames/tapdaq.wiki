@@ -11,7 +11,7 @@ You cannot use this extension with other Supported Advertising Networks extensio
 * Mediation
     - <a href="https://github.com/byrobingames/tapdaq/wiki/Implement-Tapdaq-Advertising-in-your-Stencyl-game.#banner-ads">Banner Ad</a>
     - <a href="https://github.com/byrobingames/tapdaq/wiki/Implement-Tapdaq-Advertising-in-your-Stencyl-game.#interstitial-ads">Interstitial Ad</a>
-    - Video Ad
+    - <a href="https://github.com/byrobingames/tapdaq/wiki/Implement-Tapdaq-Advertising-in-your-Stencyl-game.#video-ads">Video Ad</a>
     - Rewarded Video Ad
 
 ### Supported Networks
