@@ -40,7 +40,7 @@ From the dropdown you can select:
 Put the Start Tapdaq session block in the when created event of your first scene (for example in your loading scene). <br/>
 **You only have to use this block once.!!**<br/>
 
-Admob and Facebook requires TestDeviceId for testing ads in you game, *Test Mode* will do this for you.<br/>
+Admob and Facebook requires TestDeviceId for testing ads in your game, *Test Mode* will do this for you.<br/>
 For the other networks you need to  enable test mode in there dashboards.
 
 **Don't forget to set the block on Release mode when your publish your game, or else it will show test ads to your players.**
