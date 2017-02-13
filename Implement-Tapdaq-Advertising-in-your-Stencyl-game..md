@@ -1,5 +1,3 @@
-## Implement Tapdaq Advertising in your Stencyl game.
-
 If you don't have an account, create one on http://www.tapdaq.com and get your appID and clientKey.
 
 ### Important!!
