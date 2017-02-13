@@ -45,7 +45,7 @@ For the other networks you need to  enable test mode in there dashboards.
 
 **Don't forget to set the block on Release mode when your publish your game, or else it will show test ads to your players.**
 ***
-## Banner
+## Banner Ads
 ***
 **Load Banner**<br/>
 ![loadbanner](http://www.byrobingames.com/stencyl/tapdaq/loadbanner.png)<br/>
@@ -60,7 +60,7 @@ From the dropdown you can select:
 
 Use this block before you can show an banner
 ***
-**Show/Hide Banner**<br/>
+**Show/Hide Banner ad**<br/>
 ![showhidebanner](http://www.byrobingames.com/stencyl/tapdaq/showhidebanner.png)<br/>
 From the dropdown you can select:
 - Show
@@ -68,6 +68,39 @@ From the dropdown you can select:
 
 Can only be used when banner is loaded.
 ***
+**Move Banner ad**<br/>
+![movebanner](http://www.byrobingames.com/stencyl/tapdaq/movebanner.png)<br/>
+From the dropdown you can select:
+- Bottom
+- Top
+
+Move banner tot Bottom or Top on runtime.
+***
 **Banner Callbacks**<br/>
 ![bannercallbacks](http://www.byrobingames.com/stencyl/tapdaq/bannercallbacks.png)<br/>
+From the dropdown you can select:
+- did load
+- failed to load
+- is clicked
+
+Returns true when selected event happens.
 ***
+## Interstitial Ads
+***
+**Load/Show Interstitial ad**<br/>
+![loadshowinterstititial](http://www.byrobingames.com/stencyl/tapdaq/loadshowinterstitital.png)<br/>
+From the dropdown you can select:
+- Load
+- Show
+
+Load Interstitial first before you can show it.
+***
+**Interstitial Callbacks**<br/>
+![interstitialcallbacks](http://www.byrobingames.com/stencyl/tapdaq/interstitialcallbacks.png)<br/>
+From the dropdown you can select:
+- will display
+- did display
+- is closed
+- is clicked
+
+Returns true when selected event happens.
