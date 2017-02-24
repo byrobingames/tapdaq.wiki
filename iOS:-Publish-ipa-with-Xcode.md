@@ -22,7 +22,7 @@ Or to run your game from xcode, run "haxelib setup /path/to/Stencyl/plaf/haxe/li
 ![Capabilities](http://www.byrobingames.com/stencyl/batch/wiki/Capabilities.png)<br/>
 
 7- Push **Fix Issue** button in **"Game Center"** section<br/>
-![enablepushnotification](http://www.byrobingames.com/stencyl/tapdaq/Fixissue.png)<br/>
+![fixissue](http://www.byrobingames.com/stencyl/tapdaq/FixIssue.png)<br/>
 
 ## Upload .ipa to App Store with Xcode<br/>
 1- Create an archive of your app. Go to Product->Archive (You have to connect your device to create an Archive)<br/>
