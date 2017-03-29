@@ -41,7 +41,7 @@ Put the Start Tapdaq session block in the when created event of your first scene
 Admob and Facebook requires TestDeviceId for testing ads in your game, *Test Mode* will do this for you.<br/>
 For the other networks you need to  enable test mode in there dashboards.
 
-At the end of the block you can Register your Placement Tags, you can also add multiple placement tags by comma-separating them e.g. firsttag,secondtag,dirthtag etc...
+At the end of the block you can Register your Placement Tags, you can also add multiple placement tags by comma-separating them e.g. firsttag,secondtag,thirdtag etc...
 
 **Don't forget to set the block on Release mode when your publish your game, or else it will show test ads to your players.**
 ***
