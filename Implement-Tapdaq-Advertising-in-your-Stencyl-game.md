@@ -88,10 +88,12 @@ Returns true when selected event happens.
 ## Interstitial Ads
 ***
 **Load/Show Interstitial ad**<br/>
-![loadshowinterstititial](http://www.byrobingames.com/stencyl/tapdaq/loadshowinterstitital.png)<br/>
+![loadshowinterstititial](http://www.byrobingames.com/stencyl/tapdaq/loadshowinterstitial.png)<br/>
 From the dropdown you can select:
 - Load
 - Show
+
+Fill in the placementid. (don't forget to register)
 
 Load Interstitial first before you can show it.
 ***
@@ -113,6 +115,8 @@ From the dropdown you can select:
 - Load
 - Show
 
+Fill in the placementid. (don't forget to register)
+
 Load Video first before you can show it.
 ***
 **Video Callbacks**<br/>
@@ -132,6 +136,8 @@ Returns true when selected event happens.
 From the dropdown you can select:
 - Load
 - Show
+
+Fill in the placementid. (don't forget to register)
 
 Load Rewarded Video first before you can show it.
 ***
@@ -154,6 +160,7 @@ From the dropdown you can select:
 - intertitial
 - video
 - rewarded video
+Fill in the placementid. (don't forget to register)
 
 Returns true when selected ad type is ready, it remains true as long the ad type is ready.
 ***
