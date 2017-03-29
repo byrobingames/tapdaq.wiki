@@ -30,7 +30,7 @@ This extension supports the following Networks.<br/>
 ## Start Tapdaq
 ***
 **Start Tapdaq Session**<br/>
-![starttapdaq](http://www.byrobingames.com/stencyl/tapdaq/starttapdaq.png)<br/>
+![starttapdaq](http://www.byrobingames.com/stencyl/tapdaq/starttapdaq1.png)<br/>
 From the dropdown you can select:
 - Release mode
 - Test mode<br/>
@@ -110,7 +110,7 @@ Returns true when selected event happens.
 ## Video Ads
 ***
 **Load/Show Video ad**<br/>
-![loadshowvideo](http://www.byrobingames.com/stencyl/tapdaq/loadshowvideo.png)<br/>
+![loadshowvideo](http://www.byrobingames.com/stencyl/tapdaq/loadshowvideo1.png)<br/>
 From the dropdown you can select:
 - Load
 - Show
@@ -132,7 +132,7 @@ Returns true when selected event happens.
 ## Rewarded Video Ads
 ***
 **Load/Show Rewarded Video ad**<br/>
-![loadshowrewarded](http://www.byrobingames.com/stencyl/tapdaq/loadshowrewarded.png)<br/>
+![loadshowrewarded](http://www.byrobingames.com/stencyl/tapdaq/loadshowrewarded1.png)<br/>
 From the dropdown you can select:
 - Load
 - Show
@@ -155,7 +155,7 @@ Returns true when selected event happens.
 ## Are ads ready
 ***
 **Is ad ready**<br/>
-![isready](http://www.byrobingames.com/stencyl/tapdaq/isready.png)<br/>
+![isready](http://www.byrobingames.com/stencyl/tapdaq/isready1.png)<br/>
 From the dropdown you can select:
 - intertitial
 - video
