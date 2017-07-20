@@ -152,6 +152,28 @@ From the dropdown you can select:
 
 Returns true when selected event happens.
 ***
+## More Apps
+***
+**Load/Show More App**<br/>
+![loadshowmoreapps](http://www.byrobingames.com/stencyl/tapdaq/tapdaqloadmoreapps.png)<br/>
+![loadshowmoreapps](http://www.byrobingames.com/stencyl/tapdaq/tapdaqshowmoreapps.png)<br/>
+From the dropdown you can select:
+- Load
+- Show
+
+Load More Apps first before you can show it.
+***
+**More Apps Callbacks**<br/>
+![moreappscallback](http://www.byrobingames.com/stencyl/tapdaq/tapdaqmoreappscallbacks.png)<br/>
+From the dropdown you can select:
+- did load
+- did fail to load
+- will display
+- did display
+- did closed
+
+Returns true when selected event happens.
+***
 ## Are ads ready
 ***
 **Is ad ready**<br/>
@@ -161,6 +183,10 @@ From the dropdown you can select:
 - video
 - rewarded video
 Fill in the placementid. (don't forget to register)
+
+Returns true when selected ad type is ready, it remains true as long the ad type is ready.
+**Is More Apps ready**<br/>
+![ismoreappsready](http://www.byrobingames.com/stencyl/tapdaq/tapdaqmoreappsisready.png)<br/>
 
 Returns true when selected ad type is ready, it remains true as long the ad type is ready.
 ***
