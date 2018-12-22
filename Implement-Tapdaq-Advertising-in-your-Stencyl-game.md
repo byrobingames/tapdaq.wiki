@@ -159,7 +159,7 @@ Returns true when selected event happens.
 ***
 **Load/Show More App**<br/>
 ![loadshowmoreapps](https://byrobingames.github.io/img/tapdaq/tapdaqloadmoreapps.png)<br/>
-![loadshowmoreapps](https://byrobingames.github.io/img/stencyl/tapdaq/tapdaqshowmoreapps.png)<br/>
+![loadshowmoreapps](https://byrobingames.github.io/img/tapdaq/tapdaqshowmoreapps.png)<br/>
 From the dropdown you can select:
 - Load
 - Show
