@@ -1,7 +1,7 @@
 If you don't have an account, create one on http://www.tapdaq.com and get your appID and clientKey.
 
 ### Important!!
-To get it work on IOS you have to Download, Install and Enable “<a href="http://byrobin.nl/store/product/byrobin-extension-manager-stencylopenfl/">byRobin Extension Manager</a>”
+To get it work on IOS you have to Download, Install and Enable “<a href="https://byrobingames.github.io/">byRobin Extension Manager</a>”
 
 You cannot use this extension with other Supported Advertising Networks extensions.
 
