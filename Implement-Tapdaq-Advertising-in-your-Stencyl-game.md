@@ -28,25 +28,27 @@ This extension supports the following Networks.<br/>
 * Tapjoy
 * IronSource
 
-## Blocks
+## How to use
+This extension contains the following blocks. You can find them in your Palette under
+the “Extension” tab.<br>
+
+Fill in your Client Key and Appid in the Toolset Manager<br/>
+You can find your Client Key and Appid under your [Account at Tapdaq.](https://tapdaq.com)<br/>
+![tapdaqtoolset](https://byrobingames.github.io/img/tapdaq/tapdaqtoolset.png)<br/>
+
+Admob and Facebook requires TestDeviceId for testing ads in your game, *Testads* will do this for you.<br/>
+For the other networks you need to enable test mode in there dashboards.
+
+Register your Placement Tags, you can also add multiple placement tags by comma-separating them e.g. firsttag,secondtag,thirdtag etc...
+
+**Don't forget to disable Testads when your publish your game, or else it will show test ads to your players.**
 
 ## Start Tapdaq
 ***
 **Start Tapdaq Session**<br/>
-![starttapdaq](https://byrobingames.github.io/img/tapdaq/starttapdaq1.png)<br/>
-From the dropdown you can select:
-- Release mode
-- Test mode<br/>
-
+![starttapdaq](https://byrobingames.github.io/img/tapdaq/tapdaqstartsession.png)<br/>
 Put the Start Tapdaq session block in the when created event of your first scene (for example in your loading scene). <br/>
 **You only have to use this block once.!!**<br/>
-
-Admob and Facebook requires TestDeviceId for testing ads in your game, *Test Mode* will do this for you.<br/>
-For the other networks you need to  enable test mode in there dashboards.
-
-At the end of the block you can Register your Placement Tags, you can also add multiple placement tags by comma-separating them e.g. firsttag,secondtag,thirdtag etc...
-
-**Don't forget to set the block on Release mode when your publish your game, or else it will show test ads to your players.**
 ***
 ## Banner Ads
 ***
@@ -64,7 +66,7 @@ From the dropdown you can select:
 Use this block before you can show an banner
 ***
 **Show/Hide Banner ad**<br/>
-![showhidebanner](hhttps://byrobingames.github.io/img/tapdaq/showhidebanner.png)<br/>
+![showhidebanner](https://byrobingames.github.io/img/tapdaq/showhidebanner.png)<br/>
 From the dropdown you can select:
 - Show
 - Hide
